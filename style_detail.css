@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background: #fff;
+}
+
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px 60px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.nav-links a.active {
+  color: #ff6464;
+}
+
+.nav-links a:hover {
+  color: #ff6464;
+}
+
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.work-detail h1 {
+  font-size: 32px;
+  color: #21243d;
+  margin-bottom: 20px;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.year {
+  background: #ff6464;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.category {
+  color: #8695a4;
+  font-size: 15px;
+}
+
+.work-detail p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.work-detail h2 {
+  font-size: 24px;
+  color: #21243d;
+  margin: 30px 0 10px;
+}
+
+.work-detail h3 {
+  font-size: 20px;
+  color: #21243d;
+  margin-bottom: 15px;
+}
+
+
+.work-img {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.work-img img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #007bff2b;
+  transition: 0.3s ease;
+}
+
+.work-img img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  border-top: 1px solid #eee;
+  margin-top: 60px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.social-icon {
+  color: #21243d;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  color: #ff6464;
+  transform: scale(1.2);
+}
+
+footer p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    padding: 15px;
+  }
+
+  .work-detail h1 {
+    font-size: 26px;
+  }
+
+  .work-detail p {
+    font-size: 15px;
+  }
+
+  .work-img img {
+    border: none;
+    border-radius: 8px;
+  }
+}
